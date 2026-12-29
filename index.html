@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff5f6">
+  <meta name="description" content="Uma surpresa especial preparada com carinho.">
+  <title>Um presente para você </title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/coracao.svg">
+
+  <!-- Bootstrap 5 e Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="ambient-glow glow-one"></div>
+  <div class="ambient-glow glow-two"></div>
+  <div id="hearts" aria-hidden="true"></div>
+
+  <main class="container py-4 py-md-5">
+    <nav class="topbar d-flex justify-content-between align-items-center mb-4">
+      <span class="brand"><i class="bi bi-heart-fill"></i> um carinho especial</span>
+      <span class="top-note">feito com carinho <i class="bi bi-stars"></i></span>
+    </nav>
+
+    <!-- Tela inicial -->
+    <section class="screen active text-center" id="welcome">
+      <div class="hero-card mx-auto">
+        <div class="eyebrow"><i class="bi bi-stars"></i> uma pequena surpresa</div>
+        <div class="hero-heart" aria-hidden="true"><i class="bi bi-heart-fill"></i></div>
+        <p class="overline">PARA UMA PESSOA ESPECIAL</p>
+        <h1>Tenho algo<br><span>para você...</span></h1>
+        <p class="intro">Preparei um cantinho especial. Não é nada grandioso, mas foi feito pensando em você.</p>
+        <button class="btn btn-surprise" id="startBtn">Tenho curiosidade <i class="bi bi-arrow-right"></i></button>
+        <p class="tiny-note mt-3"><i class="bi bi-lock-heart"></i> Pode abrir, é só carinho.</p>
+      </div>
+    </section>
+
+    <!-- Envelope -->
+    <section class="screen text-center" id="letterScreen">
+      <div class="section-kicker">um recadinho esperando por você</div>
+      <h2 class="section-title">Abra com carinho 💌</h2>
+      <p class="section-copy">Às vezes, as palavras mais simples guardam os sentimentos mais bonitos.</p>
+      <button class="envelope-button" id="openLetter" aria-label="Abrir a carta">
+        <span class="envelope-back"></span>
+        <span class="letter-paper"><i class="bi bi-heart-fill"></i><br>Uma mensagem<br>para você</span>
+        <span class="envelope-front"></span>
+        <span class="envelope-flap"></span>
+        <span class="envelope-heart"><i class="bi bi-heart-fill"></i></span>
+      </button>
+      <p class="hint mt-4"><i class="bi bi-hand-index-thumb"></i> Toque no envelope para abrir</p>
+    </section>
+
+    <!-- Mensagem -->
+    <section class="screen" id="messageScreen">
+      <article class="message-card mx-auto">
+        <div class="letter-decoration"><i class="bi bi-flower1"></i><i class="bi bi-heart-fill"></i><i class="bi bi-flower1"></i></div>
+        <p class="overline text-center">UMA MENSAGEM SINCERA</p>
+        <h2 class="message-title text-center">Oi, pessoa especial! ❤️</h2>
+        <div class="message-body" id="typedMessage" aria-live="polite"></div>
+        <div class="text-center mt-4">
+          <button class="btn btn-surprise" id="revealBtn">Tem mais uma coisinha <i class="bi bi-arrow-right"></i></button>
+        </div>
+      </article>
+    </section>
+
+    <!-- Revelação final -->
+    <section class="screen text-center" id="finalScreen">
+      <div class="final-card mx-auto">
+        <div class="final-sparkle"><i class="bi bi-stars"></i></div>
+        <p class="overline">ANTES DE IR...</p>
+        <h2>Não se esqueça<br><span>do quanto você é especial.</span></h2>
+        <p class="final-message">Seu jeito, seu sorriso e a sua presença têm um valor único. Espero que esta pequena surpresa tenha deixado seu dia mais bonito, assim como você merece. 😊</p>
+        <div class="big-heart"><i class="bi bi-heart-fill"></i></div>
+        <p class="signature">Com carinho, de alguém que quis te fazer sorrir. ❤️</p>
+        <button class="btn btn-outline-romantic mt-3" id="againBtn"><i class="bi bi-arrow-counterclockwise"></i> Ver novamente</button>
+      </div>
+    </section>
+
+    <footer class="site-footer text-center mt-5">
+      <span>Um pequeno gesto, com um carinho enorme.</span>
+      <span class="d-block mt-1">feito especialmente para você <i class="bi bi-heart-fill"></i></span>
+    </footer>
+  </main>
+
+  <audio id="backgroundMusic" loop>
+    <source src="assets/musica.mp3" type="audio/mpeg">
+  </audio>
+  <button class="music-toggle" id="musicToggle" aria-label="Ativar ou pausar música" title="Música">
+    <i class="bi bi-volume-mute-fill"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

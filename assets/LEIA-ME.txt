@@ -1,0 +1,2 @@
+Opcional: coloque nesta pasta um arquivo de áudio MP3 com o nome musica.mp3.
+Se não adicionar música, o site funciona normalmente sem som.
